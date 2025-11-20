@@ -385,7 +385,7 @@ python src/main.py
 Projeto desenvolvido para fins acadêmicos.
 
 **Contato:**
-- GitHub: [seu-usuario](https://github.com/kauecavalcante)
+- GitHub: [Kauê Cavalcante](https://github.com/kauecavalcante)
 - Para dúvidas, abra uma [issue](https://github.com/seu-usuario/breast-cancer-ml-classifier/issues)
 
 ## 📄 Licença
